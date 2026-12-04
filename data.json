@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03 14:01 JST",
+  "generatedAt": "2026-12-04 10:49 JST",
   "course": "Fuji Classic",
   "priceNote": "Overseas-golfer rate, lunch included.",
   "slots": [
@@ -16,20 +16,6 @@
       "ours": false,
       "id": "T150911209",
       "weekday": "Sat"
-    },
-    {
-      "date": "2026-12-06",
-      "deadline": "12/05 16:00",
-      "io": "IN",
-      "time": "09:17",
-      "minPlayers": 2,
-      "maxSeats": 4,
-      "overseasPrice": 35500,
-      "surcharge2p": 1100,
-      "players": 0,
-      "ours": false,
-      "id": "T150911767",
-      "weekday": "Sun"
     },
     {
       "date": "2026-12-07",
@@ -74,18 +60,46 @@
       "weekday": "Tue"
     },
     {
-      "date": "2026-12-10",
-      "deadline": "12/09 16:00",
-      "io": "OUT",
-      "time": "08:52",
+      "date": "2026-12-09",
+      "deadline": "12/08 16:00",
+      "io": "IN",
+      "time": "09:17",
       "minPlayers": 2,
       "maxSeats": 4,
       "overseasPrice": 30300,
       "surcharge2p": 1100,
       "players": 0,
       "ours": false,
-      "id": "T150913234",
+      "id": "T150912708",
+      "weekday": "Wed"
+    },
+    {
+      "date": "2026-12-10",
+      "deadline": "12/09 16:00",
+      "io": "OUT",
+      "time": "09:00",
+      "minPlayers": 2,
+      "maxSeats": 4,
+      "overseasPrice": 30300,
+      "surcharge2p": 1100,
+      "players": 0,
+      "ours": false,
+      "id": "T150913235",
       "weekday": "Thu"
+    },
+    {
+      "date": "2026-12-11",
+      "deadline": "12/10 16:00",
+      "io": "IN",
+      "time": "09:17",
+      "minPlayers": 2,
+      "maxSeats": 4,
+      "overseasPrice": 30300,
+      "surcharge2p": 1100,
+      "players": 0,
+      "ours": false,
+      "id": "T150913489",
+      "weekday": "Fri"
     },
     {
       "date": "2026-12-12",
@@ -113,6 +127,20 @@
       "players": 1,
       "ours": false,
       "id": "T150913650",
+      "weekday": "Sun"
+    },
+    {
+      "date": "2026-12-13",
+      "deadline": "12/12 16:00",
+      "io": "IN",
+      "time": "09:17",
+      "minPlayers": 2,
+      "maxSeats": 4,
+      "overseasPrice": 35500,
+      "surcharge2p": 1100,
+      "players": 0,
+      "ours": false,
+      "id": "T150913666",
       "weekday": "Sun"
     },
     {
