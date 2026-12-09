@@ -1,22 +1,8 @@
 window.FC_SLOTS = {
-  "generatedAt": "2026-12-09 11:19 JST",
+  "generatedAt": "2026-12-10 01:04 JST",
   "course": "Fuji Classic",
   "priceNote": "Overseas-golfer rate, lunch included.",
   "slots": [
-    {
-      "date": "2026-12-10",
-      "deadline": "12/09 16:00",
-      "io": "OUT",
-      "time": "09:00",
-      "minPlayers": 2,
-      "maxSeats": 4,
-      "overseasPrice": 30300,
-      "surcharge2p": 1100,
-      "players": 0,
-      "ours": false,
-      "id": "T150913235",
-      "weekday": "Thu"
-    },
     {
       "date": "2026-12-11",
       "deadline": "12/10 16:00",
@@ -82,7 +68,7 @@ window.FC_SLOTS = {
       "maxSeats": 4,
       "overseasPrice": 35500,
       "surcharge2p": 1100,
-      "players": 4,
+      "players": 3,
       "ours": false,
       "id": "T150913666",
       "weekday": "Sun"
@@ -152,7 +138,7 @@ window.FC_SLOTS = {
       "maxSeats": 4,
       "overseasPrice": 35500,
       "surcharge2p": 1100,
-      "players": 1,
+      "players": 2,
       "ours": false,
       "id": "T150915818",
       "weekday": "Sun"
