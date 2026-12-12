@@ -1,36 +1,8 @@
 {
-  "generatedAt": "2026-12-12 06:58 JST",
+  "generatedAt": "2026-12-12 16:26 JST",
   "course": "Fuji Classic",
   "priceNote": "Overseas-golfer rate, lunch included.",
   "slots": [
-    {
-      "date": "2026-12-13",
-      "deadline": "12/12 16:00",
-      "io": "OUT",
-      "time": "09:09",
-      "minPlayers": 2,
-      "maxSeats": 4,
-      "overseasPrice": 35500,
-      "surcharge2p": 1100,
-      "players": 1,
-      "ours": false,
-      "id": "T150913650",
-      "weekday": "Sun"
-    },
-    {
-      "date": "2026-12-13",
-      "deadline": "12/12 16:00",
-      "io": "IN",
-      "time": "09:17",
-      "minPlayers": 2,
-      "maxSeats": 4,
-      "overseasPrice": 35500,
-      "surcharge2p": 1100,
-      "players": 2,
-      "ours": false,
-      "id": "T150913666",
-      "weekday": "Sun"
-    },
     {
       "date": "2026-12-14",
       "deadline": "12/13 16:00",
@@ -82,7 +54,7 @@
       "maxSeats": 4,
       "overseasPrice": 30300,
       "surcharge2p": 1100,
-      "players": 0,
+      "players": 1,
       "ours": false,
       "id": "T150914133",
       "weekday": "Fri"
@@ -99,20 +71,6 @@
       "players": 2,
       "ours": false,
       "id": "T150915818",
-      "weekday": "Sun"
-    },
-    {
-      "date": "2026-12-27",
-      "deadline": "12/26 16:00",
-      "io": "IN",
-      "time": "08:43",
-      "minPlayers": 2,
-      "maxSeats": 4,
-      "overseasPrice": 35500,
-      "surcharge2p": 1100,
-      "players": 0,
-      "ours": false,
-      "id": "T150916390",
       "weekday": "Sun"
     },
     {
