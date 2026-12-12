@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12 16:26 JST",
+  "generatedAt": "2026-12-13 05:44 JST",
   "course": "Fuji Classic",
   "priceNote": "Overseas-golfer rate, lunch included.",
   "slots": [
@@ -40,7 +40,7 @@
       "maxSeats": 4,
       "overseasPrice": 30300,
       "surcharge2p": 1100,
-      "players": 0,
+      "players": 2,
       "ours": false,
       "id": "T150913820",
       "weekday": "Thu"
