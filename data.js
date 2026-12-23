@@ -1,5 +1,5 @@
 window.FC_SLOTS = {
-  "generatedAt": "2026-12-23 21:18 JST",
+  "generatedAt": "2026-12-23 22:18 JST",
   "course": "Fuji Classic",
   "priceNote": "Overseas-golfer rate, lunch included.",
   "slots": [
